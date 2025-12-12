@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    background-color: brown;
+    justify-content: center;
+    align-items: center;
+}
+
+
+main{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+}
+
+.titulos{
+    font-family: "DM Serif Text", serif;
+    margin-top: 2vh;
+    display: flex;
+}
+
+.paragrafo{
+    font-family: "Zalando Sans", sans-serif;
+    width: 80vw;
+    height: auto;
+}
+
+.temperaturas{
+    display: flex;
+    margin-top: 8vh;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.exemplo{
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#titulo-calculador{
+    margin-top: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculador{
+    margin-top: 20px;
+    width: 100vw;
+    height: 20vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.input{
+    width: 240px;
+}
+
+#CelEmFa{
+    height: 4vh;
+    width: 12vw;
+}
+
+#resultado{
+    font-family: "Zalando Sans", sans-serif;
+    font-size: 30px;
+}
+
+#peso{
+    margin-bottom: 10px;
+}
+
+#botao{
+    height: 6vh;
+    width: 12vw;
+    background: rgba(114, 114, 114, 0.311);
+    font-size: 15px;
+}
+
+.baixo{
+    
+    margin-bottom: 150px;
+}
+
+footer{
+    width: 100vw;
+    height: 10vh;
+    background-color: blueviolet;
+    bottom: 0px;
+    position: fixed;
+}
+
+#baixo-footer{
+    width: 100vh;
+    height: 12vh;
+}

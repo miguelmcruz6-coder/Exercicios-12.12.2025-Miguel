@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Descubra seu IMC</h1>
+    </header>
+    <main>
+        <div class="temperaturas">
+            <h1 class="titulos">📌 O que é o IMC</h1>
+            <p class="paragrafo">- <strong>Definição:</strong> O IMC é calculado dividindo o peso (em kg) pela
+                altura (em metros) elevada ao
+                quadrado:</p>
+
+            <h3 class="exemplo">IMC = peso / (altura ^ 2)</h3>
+
+            <p class="paragrafo">- <strong>Objetivo:</strong> Estimar o estado nutricional e indicar se o
+                indivíduo está abaixo, dentro ou
+                acima do peso ideal.</p>
+            <p class="paragrafo">- <strong>Uso:</strong> É amplamente utilizado por profissionais de saúde como
+                triagem inicial, mas não
+                substitui avaliações mais completas.</p>
+        </div>
+
+        <div class="temperaturas">
+            <h1 class="titulos">📊 Interpretação dos valores</h1>
+            <p class="paragrafo">- <strong>Abaixo de 18,5:</strong> Baixo peso, risco de deficiências
+                nutricionais.</p>
+            <p class="paragrafo">- <strong>Entre 18,5 e 24,9:</strong> Peso considerado saudável.</p>
+            <p class="paragrafo">- <strong>Entre 25 e 29,9:</strong> Sobrepeso, risco aumentado de doenças
+                cardiovasculares.</p>
+            <p class="paragrafo">- <strong>Acima de 30:</strong> Obesidade, maior probabilidade de complicações
+                como diabetes e hipertensão.</p>
+        </div>
+
+        <div class="temperaturas">
+            <h1 class="titulos">⚠️ Limitações</h1>
+            <p class="paragrafo">- O IMC <strong>não diferencia massa muscular de gordura</strong>, nem
+                considera a distribuição da gordura
+                corporal.</p>
+            <p class="paragrafo">- Atletas ou pessoas com muita massa magra podem ter IMC elevado sem estarem
+                acima do peso de
+                forma prejudicial.</p>
+            <p class="paragrafo">- Por isso, o resultado deve ser interpretado com cautela e, preferencialmente,
+                acompanhado de
+                exames clínicos.</p>
+        </div>
+
+        <div class="temperaturas">
+            <h1 class="titulos">✅ Conclusão</h1>
+            <p class="paragrafo">O IMC é uma ferramenta prática e rápida para avaliar o peso em relação à
+                altura, útil para
+                identificar riscos à saúde. No entanto, <strong>não deve ser usado isoladamente</strong>: é
+                apenas um ponto de
+                partida para uma análise mais completa do estado físico e nutricional.</p>
+        </div>
+
+        <h1 class="titulos" id="titulo-calculador">Calculadora IMC</h1>
+        <div class="calculador">
+            <div>
+                <form>
+                    <label for="peso">Peso (kg):</label>
+                    <input type="number" class="input" id="peso" required placeholder="Digite seu peso ou use as setas">
+                    <br>
+                    <label for="altura">Altura (m):</label>
+                    <input type="number" step="0.01" class="input" id="altura" required
+                        placeholder="Digite seu altura ou use as setas">
+                    <br>
+            </div>
+            <div>
+                <button type="submit" id="botao">Calcular IMC</button>
+            </div>
+        </div>
+        <div class="calculador">
+            <div id="baixo-footer"></div>
+        </div>
+
+
+
+        <script>
+            document.querySelector('form').addEventListener('submit', function (event) {
+                event.preventDefault();
+                const peso = parseFloat(document.getElementById('peso').value);
+                const altura = parseFloat(document.getElementById('altura').value);
+
+                botao.addEventListener("click", () => {
+                    if (document.getElementById('peso').value == "" || document.getElementById('altura').value == "") {
+                        alert("Por favor, insira valores válidos.");
+                        return;
+                    }
+                    else {
+
+                        const imc = peso / (altura * altura);
+                        alert(`Seu IMC é: ${imc}`);
+                    }
+                });
+            });
+        </script>
+    </main>
+    <footer>
+        <p>Desenvolvido por Miguel</p>
+    </footer>
+
+
+</body>
+
+</html>
