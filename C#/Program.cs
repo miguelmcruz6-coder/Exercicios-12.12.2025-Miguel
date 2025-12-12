@@ -21,7 +21,7 @@ while (continuar)
     }
     else
     {
-        soma += int.Parse(Console.ReadLine()!);
+        soma += numero;
     }
 }
 
@@ -209,6 +209,7 @@ while (executar)
             break;
     }
 }
+
 
 
 
